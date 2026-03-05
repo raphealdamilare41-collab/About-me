@@ -1,24 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>navbar</title>
-    <link rel="stylesheet" href="style.css/">
+    <title>myself</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .navbar{
+            background-color: rebeccapurple;
+            display:flex ;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-links{
+            display: inline-flex;
+            list-style: none;
+            margin-right: 40vw;
+
+        }
+        .nav-links li{
+            margin-right: 20px;
+            color: white;
+        }
+        .web-img{
+            width: 100px;
+            margin-left: 6vw;
+            border-radius: 100%;
+        }
+
+    </style>
 </head>
+
 <body>
-    <nav>
-        <div class="logo">
-            <a href=""><img src="download.webp" alt=""></a>
+    <nav class="navbar">
+        <div class="web">
+            <img class="web-img" src="download.webp" alt="">
         </div>
-     <ul>
-    <li><a href=""></a>rapheal damilare</li>
-    <li><a href=""></a>web developer</li>
-    <li><a href=""></a> level 1</li>
-    <li><a href=""></a>my  Goal= to become a web deeveloper</li>
- </ul> 
+        <ul class="nav-links">
+            <li><a href=""></a>Raphealdamilare</li>
+            <li><a href=""></a>SQI Colleg</li>
+            <li><a href=""></a> Level 1</li>
+            <li><a href=""></a> Web deeveloper</li>
+        </ul>
     </nav>
-
-
+    <hr>
 </body>
+
 </html>

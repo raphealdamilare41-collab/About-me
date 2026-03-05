@@ -1,34 +1,38 @@
- /* style.css */
- .nav{
-    background-color: blue;
-    padding: 1em;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
- }
 
- .logo img{
-  width: 50px;
-  height:50px;
-  border-radius: 50%;
+
+
+
+/* .web{
+  width: 10px;
+  height: 10px;
+  display: flex;
+  margin-right: 10px;
+  align-items: center;
 }
 
- .nav ul{
-   list-style-type: none;
-   margin: 0px;
-   padding: 0px;
-   display: flex;
- }
+.nav-links li{
+  display: inline-block;
+  text-align: center;
+  color: rebeccapurple;
+  margin-top: 20px;
+  margin-right: 10px;
+}
+.nav-links{
+  margin: 10px;
+  text-align: center;
+  padding: 10px;
+}
+.nav-img{
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
 
- .nav li{
-   margin-right: 20px;
- }
- 
- .nav a{
-   color: #fff;
-   text-decoration: none;
-   transition: color 0.2s ease;
- }
- .nav a:hover{
-   color: #ccc;
- }
+.navbar{
+   background-color: tomato; 
+   padding: 10px;
+}
+
+.web-img{
+  width: 300px;
+} */
